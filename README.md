@@ -1,0 +1,1 @@
+# Stripo_SegoeSans
